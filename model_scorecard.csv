@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE
+Naive Baseline,7.28,9.06,8.67
+SARIMA,8.22,10.5,10.28
+Prophet,6.87,8.74,8.42
+XGBoost,5.38,7.02,6.65

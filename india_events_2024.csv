@@ -1,0 +1,23 @@
+date,event_name,event_type,affected_cities,intensity
+2024-03-22,IPL 2024 Start,cricket,"Mumbai,Chennai,Delhi,Kolkata,Hyderabad,Bengaluru",2
+2024-04-14,Baisakhi 2024,festival,"Delhi,Kolkata",2
+2024-04-15,IPL 2024 Mid Season,cricket,"Mumbai,Chennai,Delhi,Kolkata,Hyderabad,Bengaluru",2
+2024-04-17,Ram Navami 2024,festival,"Ayodhya,Varanasi",3
+2024-05-01,Summer Holiday Season,tourism,"Mumbai,Delhi,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-05-10,Char Dham Yatra 2024 Opens,pilgrimage,"Haridwar,Rishikesh,Dehradun",3
+2024-05-21,IPL 2024 Qualifier 1,cricket,Chennai,3
+2024-05-26,IPL 2024 Final,cricket,Chennai,3
+2024-06-16,UPSC Prelims 2024,govt_exam,"Delhi,Mumbai,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-09-07,Ganesh Chaturthi 2024,festival,"Mumbai,Hyderabad",3
+2024-09-09,SSC CGL 2024 Tier 1 Start,govt_exam,"Delhi,Mumbai,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-09-20,UPSC Mains 2024,govt_exam,"Delhi,Mumbai,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-09-26,SSC CGL 2024 Tier 1 End,govt_exam,"Delhi,Mumbai,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-10-02,Gandhi Jayanti Long Weekend,tourism,"Mumbai,Delhi,Chennai,Kolkata,Hyderabad,Bengaluru",2
+2024-10-12,Durga Puja 2024,festival,Kolkata,3
+2024-11-01,Tirupati Peak Season 2024,pilgrimage,Tirupati,3
+2024-11-01,Diwali 2024,festival,"Mumbai,Delhi,Kolkata,Chennai,Hyderabad,Bengaluru",3
+2024-12-25,Christmas 2024,festival,"Mumbai,Delhi,Kolkata,Chennai,Hyderabad,Bengaluru",2
+2024-12-31,New Year Eve 2025,tourism,"Mumbai,Delhi,Chennai,Kolkata,Hyderabad,Bengaluru",3
+2025-01-13,Maha Kumbh Mela Start,pilgrimage,Prayagraj,3
+2025-01-29,Kumbh Mauni Amavasya Snan,pilgrimage,Prayagraj,3
+2025-02-26,Maha Kumbh Mela End,pilgrimage,Prayagraj,3
